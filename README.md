@@ -19,7 +19,7 @@ Prueba técnica en react. Consulta de personajes de la Rick and Morty API, ver i
 
 ```bash
 # 1. Clonar el repositorio
-git clone <url-del-repositorio>
+git clone https://github.com/Chema13/prueba-tecnica-sngular.git
 cd prueba-tecnica
 
 # 2. Instalar dependencias
